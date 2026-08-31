@@ -1,0 +1,6 @@
+{
+  "name": "MIN 3 Langsa",
+  "description": "Website resmi Madrasah Ibtidaiyah Negeri 3 Langsa - Membangun Generasi Islami, Cerdas & Berakhlak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
